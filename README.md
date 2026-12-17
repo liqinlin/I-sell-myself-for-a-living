@@ -1,5 +1,9 @@
 # Tool ID Reminder
 ## 机台防呆小程序
+<img width="2559" height="1446" alt="ffac2611c9893e635e2b0c1c50d8ff4a" src="https://github.com/user-attachments/assets/3374093e-33d2-47b5-a7a4-3dce31bf26e8" />
+<img width="476" height="287" alt="a80a19ac4afebc43402d6a535f76f759" src="https://github.com/user-attachments/assets/6ca82d9d-f15b-4d31-82b1-76d411f12482" />
+<img width="518" height="501" alt="7cab0e4e33744b531ab99fb015d8e5dc" src="https://github.com/user-attachments/assets/56d121b6-7fc4-446c-aeb4-72da970dc2ce" />
+
 
 ### 1. 功能简介 | Overview
 
@@ -44,3 +48,4 @@ Tool ID Reminder continuously displays a highly visible Tool ID on the equipment
 
 **操作前，先确认机台。**  
 **Verify the Tool ID Before You Act.**
+
